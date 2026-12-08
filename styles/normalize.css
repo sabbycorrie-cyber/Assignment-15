@@ -108,10 +108,6 @@ sub {
 }
 sup {
   top: -0.5em;
-2026-01-28 12:34 necolas.github.io/normalize.css/8.0.1/normalize.css
-https://necolas.github.io/normalize.css/8.0.1/normalize.css 2/6
-2026-01-28 12:34
-necolas.github.io/normalize.css/8.0.1/normalize.css
 }
 /* Embedded content
 ========================================================================== */
@@ -160,14 +156,13 @@ button,
 [type="button"],
 [type="reset"],
 [type="submit"] {-webkit-appearance: button;
+  appearance: button;
 }
 /**
 * Remove the inner border and padding in Firefox.
 */
 button::-moz-focus-inner,
 [type="button"]::-moz-focus-inner,
-3/6
-https://necolas.github.io/normalize.css/8.0.1/normalize.css
 [type="reset"]::-moz-focus-inner,
 [type="submit"]::-moz-focus-inner {
   border-style: none;
@@ -238,6 +233,7 @@ https://necolas.github.io/normalize.css/8.0.1/normalize.css 4/6
  */
 [type="search"] {
   -webkit-appearance: textfield; /* 1 */
+  appearance: textfield;
   outline-offset: -2px; /* 2 */
 }
 /**
@@ -279,12 +275,6 @@ template {
 /**
  * Add the correct display in IE 10.
  */
-2026-01-28 12:34 necolas.github.io/normalize.css/8.0.1/normalize.css
-https://necolas.github.io/normalize.css/8.0.1/normalize.css 5/6
-2026-01-28 12:34
-necolas.github.io/normalize.css/8.0.1/normalize.css
 [hidden] {
-display: none;
+  display: none;
 }
-6/6
-https://necolas.github.io/normalize.css/8.0.1/normalize.c

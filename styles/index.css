@@ -1,0 +1,74 @@
+body {
+    color: #212529;
+}
+
+.hero {
+    color: #9b00c2;
+    padding: 80px 0px;
+    margin-bottom: 48px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+}
+
+.hero-text {
+    max-width: 720px;
+    margin: 0px auto;
+    font-size: 18px;
+    line-height: 28px;
+    color: #bd2fca;
+}
+
+.card {
+    font-family: 'Arial', sans-serif;
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(18, 179, 18, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    color:#b25fc7;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.card-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    font-size: 16px;
+    line-height: 24px;
+    flex-grow: 1;
+}
+
+.card .btn,
+.btn-sabantho,
+.btn-work,
+.btn-contact {
+    align-self: flex-start;
+    margin-top: 16px;
+    padding: 8px 16px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #9b00c2;
+    border: none;
+}
+
+.card .btn:hover {
+    background-color: #7a00a0;
+}
